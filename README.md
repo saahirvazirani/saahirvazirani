@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Saahir! 👋
 
-<!--
-**saahirvazirani/saahirvazirani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study **computer science and economics at Princeton University**. I'm interested in AI safety, startups, and technical governance.
 
-Here are some ideas to get you started:
+| What I'm exploring | Find me elsewhere |
+| --- | --- |
+| 🤖 AI safety and technical governance | [Website](https://saahirvazirani.github.io) |
+| 🚀 Startups and building useful tools | [LinkedIn](https://www.linkedin.com/in/saahir-vazirani-5850a9297/) |
+| 🧩 Computer science and economics | [X](https://x.com/SaahirVazirani) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Recent projects
+
+- [AI incident extraction](https://github.com/saahirvazirani/ai-incident-extraction)
+- [Conjecture counterexamples](https://github.com/saahirvazirani/conjecture-counterexamples)
+- [ReadRank](https://github.com/saahirvazirani/readrank)
+
+You can see my latest work and contribution activity below. ↓
