@@ -1,0 +1,21 @@
+name: Refresh activity
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw last 26 weeks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='{ user(login:"saahirvazirani"){ contributionsCollection {contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}' | python3 activity.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add activity.svg
+          git diff --cached --quiet || (git commit -m "Refresh contribution chart" && git push)
