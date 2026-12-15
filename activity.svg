@@ -3,7 +3,7 @@
 <rect width="880" height="298" fill="#101b30" rx="16"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#eff6ff">
 <text x="30" y="40" font-size="23" font-weight="bold">63 contributions</text>
-<text x="850" y="39" text-anchor="end" font-size="15" fill="#b2c6df">24 active days   ·   Jun 21 – Dec 14, 2026</text>
+<text x="850" y="39" text-anchor="end" font-size="15" fill="#b2c6df">24 active days   ·   Jun 21 – Dec 15, 2026</text>
 <rect x="30" y="158" width="21" height="10" rx="2" fill="#213450"/>
 <rect x="30" y="171" width="21" height="10" rx="2" fill="#213450"/>
 <rect x="30" y="184" width="21" height="10" rx="2" fill="#213450"/>
@@ -200,6 +200,7 @@
 <rect x="830" y="140.5" width="21" height="3.5" rx="3" fill="#71d6da"/>
 <rect x="830" y="158" width="21" height="10" rx="2" fill="#325b93"/>
 <rect x="830" y="171" width="21" height="10" rx="2" fill="#213450"/>
+<rect x="830" y="184" width="21" height="10" rx="2" fill="#213450"/>
 <text x="810" y="277" font-size="13" fill="#b2c6df">Dec 13</text>
 </g>
 </svg>
