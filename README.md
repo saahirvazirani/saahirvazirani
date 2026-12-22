@@ -8,21 +8,21 @@ I study **computer science and economics at Princeton**. I’m interested in AI 
 
 ### Three questions I’ve worked on
 
-<details open>
-<summary><strong>Can you trace an AI incident report back to the exact words in its source?</strong></summary>
-
-[AI incident extraction](https://github.com/saahirvazirani/ai-incident-extraction) uses a language model to pull structured fields from reports. The part I care about is verification. Can a reviewer find the quote behind each claim?
-
-</details>
 <details>
-<summary><strong>What if studying felt like exploring a new world?</strong></summary>
+<summary><strong>Lightward</strong> · What if studying felt like exploring a new world?</summary>
 
 In [Lightward](https://saahirvazirani.github.io/play-lightward/), you explore the Lantern Isles and recruit companions while practicing math, Spanish, or your own study material. The game adapts what you review next based on how you play.
 
 </details>
 <details>
-<summary><strong>Which essay would you send to a friend, and why?</strong></summary>
+<summary><strong>ReadRank</strong> · Which essay would you send to a friend, and why?</summary>
 
 [ReadRank](https://saahirvazirani.github.io/readrank/) lets you rank essays, Substack posts, and blog articles by comparing two at a time. Pick a favorite and send it as a digital postcard with a note about why it made you think of someone.
+
+</details>
+<details>
+<summary><strong>AI Incident Extraction</strong> · Can you trace an AI incident report back to the exact words in its source?</summary>
+
+[AI incident extraction](https://github.com/saahirvazirani/ai-incident-extraction) uses a language model to pull structured fields from reports. The part I care about is verification. Can a reviewer find the quote behind each claim?
 
 </details>
