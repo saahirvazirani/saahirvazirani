@@ -9,9 +9,9 @@ I study **computer science and economics at Princeton**. I’m interested in AI 
 ### Three questions I’ve worked on
 
 <details>
-<summary><strong>Lightward</strong> · What if studying felt like exploring a new world?</summary>
+<summary><strong>Lightheaded</strong> · What if studying felt like exploring a new world?</summary>
 
-In [Lightward](https://saahirvazirani.github.io/play-lightward/), you explore the Lantern Isles and recruit companions while practicing math, Spanish, or your own study material. The game adapts what you review next based on how you play.
+In [Lightheaded](https://saahirvazirani.github.io/play-lightheaded/), you explore the Lantern Isles and recruit companions while practicing math, Spanish, or your own study material. The game adapts what you review next based on how you play.
 
 </details>
 <details>
